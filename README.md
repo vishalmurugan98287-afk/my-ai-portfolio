@@ -1,4 +1,4 @@
 # my-ai-portfolio
-NAME : HASAN
-DEPT: 
-BRANCH: 
+NAME : vishal
+DEPT: MECHATRONICS
+BRANCH: BE
